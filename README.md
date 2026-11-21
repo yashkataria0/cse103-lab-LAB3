@@ -1,6 +1,22 @@
 # CSE103 Lab — LAB 3: GitHub Collaboration & API Interaction
 
-![Last Commit](https://img.shields.io/github/last-commit/KatariaCode/cse103-lab-LAB3)
+![Last Commit](https://img.shields.io/github/last-commit/yashkataria0/cse103-lab-LAB3)
+![Language](https://img.shields.io/badge/language-Python-blue)
+![Status](https://img.shields.io/badge/status-active-brightgreen)
+
+## Overview
+
+This repository contains lab work for LAB 3 of the
+Computer Fundamentals & Career Pathways (CSE103) course at
+K.R. Mangalam University, Gurugram.
+
+## Repository Structure
+
+
+cat > README.md << 'EOF'
+# CSE103 Lab — LAB 3: GitHub Collaboration & API Interaction
+
+![Last Commit](https://img.shields.io/github/last-commit/yashkataria0/cse103-lab-LAB3)
 ![Language](https://img.shields.io/badge/language-Python-blue)
 ![Status](https://img.shields.io/badge/status-active-brightgreen)
 
@@ -14,10 +30,10 @@ K.R. Mangalam University, Gurugram.
 
 ```
 cse103-lab-LAB3/
-+-- README.md        # Project documentation (this file)
-+-- CHANGELOG.md     # Version history
-+-- main.py          # Primary Python script
-+-- .gitignore       # Files excluded from Git tracking
++-- README.md       # Project documentation (this file)
++-- CHANGELOG.md    # Version history
++-- main.py         # Primary Python script
++-- .gitignore      # Files excluded from Git tracking
 ```
 
 ## Skills Demonstrated
@@ -33,7 +49,7 @@ cse103-lab-LAB3/
 ## How to Run
 
 ```bash
-git clone https://github.com/KatariaCode/cse103-lab-LAB3.git
+git clone https://github.com/yashkataria0/cse103-lab-LAB3.git
 cd cse103-lab-LAB3
 python3 main.py
 ```

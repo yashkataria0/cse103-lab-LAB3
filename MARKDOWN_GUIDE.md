@@ -31,8 +31,8 @@ Hyperlink: [GitHub](https://github.com)
 Table:
 
 | Column 1 | Column 2 | Column 3 |
-|----------|:--------:|---------:|
-| Left     | Centre   | Right    |
+|----------|:--------:|----------:|
+| Left     | Centre   | Right     |
 
 Blockquote:
 
